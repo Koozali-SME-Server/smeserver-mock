@@ -1,0 +1,41 @@
+[smeserver-mock]
+enabled=1
+mirrorlist=http://mirrorlist.contribs.org/mirrorlist/smeos-10
+name=SME Server - os smeserver-mock
+gpgcheck=0
+enablegroups=1
+includepkgs=smeserver-mock
+
+[smeserver-mock-updates]
+enabled=1
+mirrorlist=http://mirrorlist.contribs.org/mirrorlist/smeupdates-10
+name=SME Server - updates smeserver-mock
+gpgcheck=1
+enablegroups=1
+includepkgs=smeserver-mock
+
+[smeserver-mock-test]
+enabled=0
+mirrorlist=http://mirrorlist.contribs.org/mirrorlist/smetest-10
+name=SME Server - test smeserver-mock
+gpgcheck=0
+enablegroups=1
+includepkgs=smeserver-mock
+
+[smeserver-mock-dev]
+enabled=0
+mirrorlist=http://mirrorlist.contribs.org/mirrorlist/smedev-10
+name=SME Server - dev smeserver-mock
+gpgcheck=0
+enablegroups=1
+includepkgs=smeserver-mock
+
+[smeserver-mock-updates-testing]
+enabled=0
+mirrorlist=http://mirrorlist.contribs.org/mirrorlist/smeupdates-testing-10
+name=SME Server - updates-testing smeserver-mock
+gpgcheck=0
+enablegroups=1
+includepkgs=smeserver-mock
+
+

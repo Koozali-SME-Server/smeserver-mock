@@ -1,0 +1,3 @@
+#!/bin/bash
+rm -f clog
+cvs commit -m "$(make clog)"
