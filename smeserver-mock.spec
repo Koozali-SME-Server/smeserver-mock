@@ -4,7 +4,7 @@ Summary: smeserver-mock tools for building RPMs
 %define name smeserver-mock
 Name: %{name}
 %define version 11.0.0
-%define release 1
+%define release 2
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -13,18 +13,21 @@ Source: %{name}-%{version}.tar.xz
 
 BuildRoot: /var/tmp/%{name}-%{version}-%{release}-buildroot
 BuildArchitectures: noarch
-Requires: e-smith-devtools
+Requires: smeserver-devtools
 Requires: mock
 Requires: glances 
 Requires: make rpm-build rpm-sign wget
 Requires: cmake automake libtool
-Buildrequires: e-smith-devtools
+BuildRequires: smeserver-devtools
 # needed for scl
 #Requires: scl-utils scl-utils-build centos-release-scl centos-release-scl-rh
 #Requires: python27-build
 AutoReqProv: no
 
 %changelog
+* Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-2.sme
+- Change Requires: e-smith- to Requires:smeserver-
+
 * Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-1.sme
 - Update Release and Version to base version and 1st release for SME11 [SME: 12518]
 
