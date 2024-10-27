@@ -6,7 +6,7 @@ SMEServer Koozali developed git repo for smeserver-mock smeserver
 <br />https://wiki.koozali.org/Rpm_build_example_using_cvs/mock
 
 ## Bugzilla
-Show list of outstanding bugs: [here](https://bugs.koozali.org/buglist.cgi?component=smeserver-mock&product=SME%20Server%2010.X&query_format=advanced&limit=0&bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&bug_status=CONFIRMED)
+Show list of outstanding bugs: [here](https://bugs.koozali.org/buglist.cgi?quicksearch=smeserver-mock)
 
 ## Description
 
