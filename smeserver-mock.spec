@@ -4,7 +4,7 @@ Summary: smeserver-mock tools for building RPMs
 %define name smeserver-mock
 Name: %{name}
 %define version 11.0.0
-%define release 3
+%define release 4
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -15,7 +15,10 @@ BuildRoot: /var/tmp/%{name}-%{version}-%{release}-buildroot
 BuildArchitectures: noarch
 Requires: smeserver-devtools
 Requires: mock
-Requires: glances 
+Requires: glances
+Requires: koji
+Requires: git git-lfs 
+Requires: lua
 Requires: make rpm-build rpm-sign wget
 Requires: cmake automake libtool
 BuildRequires: smeserver-devtools
@@ -25,6 +28,10 @@ BuildRequires: smeserver-devtools
 AutoReqProv: no
 
 %changelog
+* Wed Dec 18 2024 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-4.sme
+- update dnf repo  [SME: 12829]
+- add sme11 mock file
+
 * Thu Apr 04 2024 Brian Read <brianr@koozali.org> 11.0.0-3.sme
 - Set license file to GPL2.0  [SME: 12577]
 
