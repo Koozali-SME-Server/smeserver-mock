@@ -4,5 +4,5 @@ mirrorlist=http://mirrorlist.contribs.org/mirrorlist/smeos-11
 name=SME Server - os smeserver-mock
 gpgcheck=0
 enablegroups=1
-includepkgs=smeserver-mock,smeserver-devtools,perl-Algorithm-Dependency,prl-File-Flat,perl-File-chmod,perl-JSON-PP,perl-Test-Inline
+includepkgs=smeserver-mock,smeserver-devtools,perl-Algorithm-Dependency,perl-File-Flat,perl-File-chmod,perl-JSON-PP,perl-Test-Inline
 
