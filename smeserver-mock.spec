@@ -4,7 +4,7 @@ Summary: smeserver-mock tools for building RPMs
 %define name smeserver-mock
 Name: %{name}
 %define version 11.0.0
-%define release 5
+%define release 6
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -28,6 +28,10 @@ BuildRequires: smeserver-devtools
 AutoReqProv: no
 
 %changelog
+* Mon Jan 20 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-6.sme
+- remove copy or perl.prov for sme11 [SME: 12880]
+- remove openfusion [SME: 12881] 
+
 * Sat Jan 11 2025 Trevor Batley <trevorb@koozali.org> 11.0.0-5.sme
 - fix typo of perl-File-Flat in includepkgs of smeserver-mock.config
 
