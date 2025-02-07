@@ -4,7 +4,7 @@ Summary: smeserver-mock tools for building RPMs
 %define name smeserver-mock
 Name: %{name}
 %define version 11.0.0
-%define release 6
+%define release 7
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -28,6 +28,9 @@ BuildRequires: smeserver-devtools
 AutoReqProv: no
 
 %changelog
+* Fri Feb 07 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-7.sme
+- add python packages for repoview and zsync
+
 * Mon Jan 20 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-6.sme
 - remove copy or perl.prov for sme11 [SME: 12880]
 - remove openfusion [SME: 12881] 
