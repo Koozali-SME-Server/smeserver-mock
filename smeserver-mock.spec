@@ -4,7 +4,7 @@ Summary: smeserver-mock tools for building RPMs
 %define name smeserver-mock
 Name: %{name}
 %define version 11.0.0
-%define release 7
+%define release 8
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -28,6 +28,9 @@ BuildRequires: smeserver-devtools
 AutoReqProv: no
 
 %changelog
+* Sat Mar 07 2026 Trevor Batley <trevorb@koozali.org> 11.0.0-8.sme
+- add sme11 ISO build config
+
 * Fri Feb 07 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-7.sme
 - add python packages for repoview and zsync
 
