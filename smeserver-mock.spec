@@ -4,7 +4,7 @@ Summary: smeserver-mock tools for building RPMs
 %define name smeserver-mock
 Name: %{name}
 %define version 11.0.0
-%define release 8
+%define release 9
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL2.0
@@ -28,6 +28,9 @@ BuildRequires: smeserver-devtools
 AutoReqProv: no
 
 %changelog
+* Sun Nov 29 2016 Trevor Batley >trevorb@koozali.org> 11.0.0-9.sme10
+- Add conversion from .po to .mo files to koji build process (include gettext in mock env) [SME: 13850]
+
 * Sat Mar 07 2026 Trevor Batley <trevorb@koozali.org> 11.0.0-8.sme
 - add sme11 ISO build config
 
