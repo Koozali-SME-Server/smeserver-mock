@@ -28,7 +28,7 @@ BuildRequires: smeserver-devtools
 AutoReqProv: no
 
 %changelog
-* Sun Nov 29 2016 Trevor Batley >trevorb@koozali.org> 11.0.0-9.sme10
+* Sun Nov 29 2026 Trevor Batley >trevorb@koozali.org> 11.0.0-9.sme10
 - Add conversion from .po to .mo files to koji build process (include gettext in mock env) [SME: 13850]
 
 * Sat Mar 07 2026 Trevor Batley <trevorb@koozali.org> 11.0.0-8.sme
